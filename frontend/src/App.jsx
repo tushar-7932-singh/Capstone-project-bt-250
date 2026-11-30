@@ -35,7 +35,7 @@ function App() {
     formData.append("file", file);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/classify", {
+      const response = await fetch("https://capstone-project-bt-250.onrender.com/classify", {
         method: "POST",
         body: formData,
       });
