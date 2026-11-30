@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: hydroponics-cbir-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
