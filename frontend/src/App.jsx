@@ -73,13 +73,13 @@ function App() {
   };
 
   const getImageUrl = (path) => {
-    const encodedPath = path
-      .split("/")
-      .map((part) => encodeURIComponent(part))
-      .join("/");
+  const encodedPath = path
+    .split("/")
+    .map((part) => encodeURIComponent(part))
+    .join("/");
 
-    return `http://127.0.0.1:8000/reference/${encodedPath}`;
-  };
+  return `https://capstone-project-bt-250.onrender.com/reference/${encodedPath}`;
+};
 
   return (
     <div className="app">
