@@ -52,7 +52,7 @@ async def classify_image(file: UploadFile = File(...)):
     formatted_results = []
 
     for item in results:
-        relative_path = Path(item["path"]).resolve().relative_to((ROOT / "data" / "reference").resolve())
+        relative_path = Path(str(item["path"]).replace("\\", "/")).resolve().relative_to((ROOT / "data" / "reference").resolve())
 
         formatted_results.append({
             "path": str(relative_path).replace("\\", "/"),
